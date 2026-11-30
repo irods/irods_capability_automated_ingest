@@ -45,7 +45,7 @@ setup(
         "progressbar2",
         "python-irodsclient<4.0.0",
         "python-redis-lock>=4.0.1,<5.0.0",
-        "redis>=6.4.0, <7.0.0",
+        "redis>=6.4.0,<7.0.0",
         "structlog>=18.1.0",
     ],
     setup_requires=["setuptools>=38.6.0"],
